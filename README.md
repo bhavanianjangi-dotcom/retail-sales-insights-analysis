@@ -83,3 +83,9 @@ Project Title: Retail Sales Insights & Performance Analysis
 Tool: Microsoft Excel
 
 Year of Analysis: 2026
+
+
+
+## Dashboard Preview
+
+![Retail Sales Dashboard](dashboard.png)
